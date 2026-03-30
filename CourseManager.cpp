@@ -41,7 +41,7 @@ void CourseManager::removeStudent() {
     cin >> id;
     
     auto it = remove_if(students.begin(), students.end(),
-            [id](Student stud) { return stud.getId() == id; });
+            [id](const Student& stud) { return stud.getId() == id; });
     
     if (it != students.end()) {
         students.erase(it, students.end());
@@ -58,7 +58,7 @@ void CourseManager::searchStudent() {
     cin >> id;
     
     auto it = find_if(students.begin(), students.end(),
-        [id](Student stud) { return stud.getId() == id; });
+        [id](const Student& stud) { return stud.getId() == id; });
     
     if (it != students.end()) {
         it->displayStudentInfo();
@@ -85,7 +85,7 @@ void CourseManager::enrollStudent() {
     cin >> id;
 
     auto it = find_if(students.begin(), students.end(),
-            [id](Student stud) { return stud.getId() == id; });
+            [id](const Student& stud) { return stud.getId() == id; });
     
     if (it != students.end()) {
         cout << "Enter Course Name: ";
@@ -104,7 +104,7 @@ void CourseManager::showStudentCourses() {
     cin >> id;
 
     auto it = find_if(students.begin(), students.end(),
-        [id](Student stud) { return stud.getId() == id; });
+        [id](const Student& stud) { return stud.getId() == id; });
     
     if (it != students.end()) {
         it->displayCourses();
@@ -121,7 +121,7 @@ void CourseManager::sortStudentsByGPA() {
     }
     
     sort(students.begin(), students.end(),
-        [](Student a, Student b) { return a.getGpa() > b.getGpa(); });
+        [](const Student& a, const Student& b) { return a.getGpa() > b.getGpa(); });
     cout << "Students sorted by GPA (Highest to Lowest).\n";
     displayAllStudents();
 }

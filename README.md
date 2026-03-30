@@ -8,10 +8,10 @@ This is a C++ console application developed to manage students and their enrolle
 
 1. **Prerequisites:** A C++ compiler supporting C++11 or later (e.g., GCC, Clang, or MSVC).
 2. **Compilation:** Open your terminal in the project directory and run:
-   `g++ -o student_manager main.cpp`
+   `g++ -o course_management main.cpp`
 3. **Running the Application:**
-   - On Windows: `student_manager.exe`
-   - On Mac/Linux: `./student_manager`
+   - On Windows: `course_management.exe`
+   - On Mac/Linux: `./course_management`
 
 ## Usage
 

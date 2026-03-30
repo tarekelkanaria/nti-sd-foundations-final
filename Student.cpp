@@ -3,8 +3,8 @@
 
 Student::Student(int identity, string nam, double gpaDegree) : Person(nam), id(identity), gpa(gpaDegree) {}
 
-int Student::getId() { return id; }
-double Student::getGpa()  { return gpa; }
+int Student::getId() const { return id; }
+double Student::getGpa() const  { return gpa; }
 void Student::enrollCourse(string courseName) {
     auto result = courses.insert(courseName);
     if (result.second) {

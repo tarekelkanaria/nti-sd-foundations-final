@@ -14,8 +14,8 @@ private:
 
 public:
     Student(int identity, string nam, double gpaDegree);
-    int getId();
-    double getGpa();
+    int getId() const;
+    double getGpa() const;
     void enrollCourse(string courseName);
     void displayCourses();
     void displayStudentInfo();
